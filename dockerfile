@@ -13,7 +13,7 @@ ENV WEBHOOK_URL=https://${RENDER_EXTERNAL_HOSTNAME}
 
 # Copy .env variables into container
 # (Optional: you can set env vars in Render dashboard instead)
-COPY .env /home/node/.n8n/.env
+
 
 # Start n8n
 CMD ["n8n", "start"]
